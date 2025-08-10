@@ -1,0 +1,11 @@
+[project]
+name = "prj-1-ridehail-live-metrics"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "faker>=37.5.3",
+    "faker-vehicle>=0.2.0",
+    "mimesis>=18.0.0",
+]

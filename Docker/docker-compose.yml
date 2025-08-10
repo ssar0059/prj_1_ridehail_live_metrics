@@ -130,10 +130,10 @@ services:
 
   coordinator:
     # In case you are using Apple Silicon ARM chips use the below image for Druid
-    # image: ghcr.io/arm64-compat/apache/druid:31.0.1
+    image: ghcr.io/arm64-compat/apache/druid:31.0.1
 
     # Use this for Linux/Windows
-    image: apache/druid:32.0.0
+    # image: apache/druid:32.0.0
 
     container_name: coordinator
     volumes:
@@ -153,10 +153,10 @@ services:
 
   broker:
     # In case you are using Apple Silicon ARM chips use the below image for Druid
-    # image: ghcr.io/arm64-compat/apache/druid:31.0.1
+    image: ghcr.io/arm64-compat/apache/druid:31.0.1
 
     # Use this for Linux/Windows
-    image: apache/druid:32.0.0
+    # image: apache/druid:32.0.0
     container_name: broker
     volumes:
       - broker_var:/opt/druid/var
@@ -175,10 +175,10 @@ services:
 
   historical:
     # In case you are using Apple Silicon ARM chips use the below image for Druid
-    # image: ghcr.io/arm64-compat/apache/druid:31.0.1
+    image: ghcr.io/arm64-compat/apache/druid:31.0.1
 
     # Use this for Linux/Windows
-    image: apache/druid:32.0.0
+    # image: apache/druid:32.0.0
     container_name: historical
     volumes:
       - druid_shared:/opt/shared
@@ -198,10 +198,10 @@ services:
 
   middlemanager:
     # In case you are using Apple Silicon ARM chips use the below image for Druid
-    # image: ghcr.io/arm64-compat/apache/druid:31.0.1
+    image: ghcr.io/arm64-compat/apache/druid:31.0.1
 
     # Use this for Linux/Windows
-    image: apache/druid:32.0.0
+    # image: apache/druid:32.0.0
     container_name: middlemanager
     volumes:
       - druid_shared:/opt/shared
@@ -222,10 +222,10 @@ services:
 
   router:
     # In case you are using Apple Silicon ARM chips use the below image for Druid
-    # image: ghcr.io/arm64-compat/apache/druid:31.0.1
+    image: ghcr.io/arm64-compat/apache/druid:31.0.1
 
     # Use this for Linux/Windows
-    image: apache/druid:32.0.0
+    # image: apache/druid:32.0.0
     container_name: router
     volumes:
       - router_var:/opt/druid/var

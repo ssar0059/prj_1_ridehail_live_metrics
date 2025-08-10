@@ -1,8 +1,8 @@
 # USE THIS FOR APPLE SILICON
-# FROM flink:1.20.0
+FROM flink:1.20.0
 
 # USE THIS FOR LINUX/WINDOWS
-FROM flink:latest
+# FROM flink:latest
 
 # Install Python
 RUN apt-get update -y && \
